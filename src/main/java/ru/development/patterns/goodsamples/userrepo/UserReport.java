@@ -17,6 +17,4 @@ public class UserReport {
         User user = repo.getUser(userId);
         logger.info("Отчет для пользователя {}", user.getName());
     }
-
-
 }

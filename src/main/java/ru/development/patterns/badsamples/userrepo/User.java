@@ -3,6 +3,7 @@ package ru.development.patterns.badsamples.userrepo;
 import java.util.Random;
 
 public class User {
+
     private final int id;
     private final String name;
 
